@@ -1,0 +1,37 @@
+[
+  {
+    "name": "gmail",
+    "link": "https://mail.google.com",
+    "icon": "link"
+  },
+  {
+    "name": "Search Google",
+    "link": "https://google.com/search?q={argument}",
+    "icon": "link"
+  },
+  {
+    "name": "gpt",
+    "link": "https://chatgpt.com/",
+    "icon": "link"
+  },
+  {
+    "name": "calendar",
+    "link": "https://calendar.google.com/",
+    "icon": "link"
+  },
+  {
+    "name": "Open Github",
+    "link": "https://github.com/",
+    "icon": "link"
+  },
+  {
+    "name": "my-project-quip",
+    "link": "https://quip-amazon.com/3QSTABfVGd54/Manipulating-and-Querying-Cloud-Resources-via-Reinforcement-Learning",
+    "icon": "link"
+  },
+  {
+    "name": "Search DuckDuckGo",
+    "link": "https://duckduckgo.com/?q={argument}",
+    "icon": "link"
+  }
+]
